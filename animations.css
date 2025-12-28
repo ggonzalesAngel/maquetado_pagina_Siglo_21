@@ -1,0 +1,102 @@
+/* animations.css */
+
+/* Fade-in al scroll */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Animación flotante para logo */
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Hover suave para las cards */
+.card, .gallery-img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover, .gallery-img:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(76, 175, 80, 0.15);
+}
+
+/* Galería */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.gallery-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Animación de título principal */
+.title-animated {
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: titleFade 1.5s ease forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes titleFade {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Animación suave para botones y enlaces de navegación */
+.main-nav a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #e8f5e8;
+  transform: translateY(-2px);
+}
+
+/* Footer fade-in */
+.site-footer {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.site-footer.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Animaciones para las cards de carreras */
+.career-card {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: careerAppear 0.8s ease forwards;
+}
+
+.career-card:nth-child(1) { animation-delay: 0.1s; }
+.career-card:nth-child(2) { animation-delay: 0.2s; }
+.career-card:nth-child(3) { animation-delay: 0.3s; }
+.career-card:nth-child(4) { animation-delay: 0.4s; }
+.career-card:nth-child(5) { animation-delay: 0.5s; }
+.career-card:nth-child(6) { animation-delay: 0.6s; }
+
+@keyframes careerAppear {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

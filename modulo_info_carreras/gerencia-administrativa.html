@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerencia Administrativa - Liceo Siglo 21</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f8fff8 0%, #e8f5e8 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            color: white;
+            padding: 50px 0;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .year-section {
+            background: white;
+            margin: 30px 0;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #4CAF50;
+        }
+        .year-section h2 {
+            color: #2E7D32;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        .year-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .year-section li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e8f5e9;
+            position: relative;
+            padding-left: 25px;
+        }
+        .year-section li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        .year-section li:last-child {
+            border-bottom: none;
+        }
+        .inscribirme-btn {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 40px auto;
+            display: block;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+        }
+        .inscribirme-btn:hover {
+            background: linear-gradient(135deg, #2E7D32, #1B5E20);
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+        }
+        .career-info {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+        .back-btn {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 20px 0;
+            font-weight: 600;
+        }
+        .back-btn:hover {
+            background: #2E7D32;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button class="back-btn" onclick="window.history.back()">← Volver</button>
+    </div>
+    
+    <header>
+        <div class="container">
+            <h1>GERENCIA ADMINISTRATIVA</h1>
+            <p class="subtitle">Desarrollo de habilidades directivas y gestión empresarial</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="career-info">
+            <p><strong>Duración:</strong> 3 años | <strong>Modalidad:</strong> Diario | <strong>Mensualidad:</strong> Q290</p>
+        </div>
+
+        <div class="year-section">
+            <h2>Primer Año</h2>
+            <ul>
+                <li>Introducción a la Administración</li>
+                <li>Contabilidad Básica</li>
+                <li>Matemáticas para Negocios</li>
+                <li>Informática Administrativa</li>
+                <li>Comunicación Organizacional</li>
+                <li>Principios de Mercadeo</li>
+                <li>Derecho Comercial</li>
+            </ul>
+        </div>
+
+        <div class="year-section">
+            <h2>Segundo Año</h2>
+            <ul>
+                <li>Gestión de Recursos Humanos</li>
+                <li>Contabilidad de Costos</li>
+                <li>Planeación Estratégica</li>
+                <li>Investigación de Mercados</li>
+                <li>Finanzas Corporativas</li>
+                <li>Logística y Cadena de Suministro</li>
+                <li>Emprendimiento e Innovación</li>
+            </ul>
+        </div>
+
+        <div class="year-section">
+            <h2>Tercer Año</h2>
+            <ul>
+                <li>Gerencia Estratégica</li>
+                <li>Administración de Proyectos</li>
+                <li>Gestión de Calidad Total</li>
+                <li>Comercio Internacional</li>
+                <li>Ética Empresarial</li>
+                <li>Práctica Supervisada Gerencial</li>
+                <li>Formulación de Plan de Negocios</li>
+            </ul>
+        </div>
+
+        <button class="inscribirme-btn" onclick="window.open('https://wa.me/+50278705377?text=Hola, me interesa inscribirme en la carrera de GERENCIA ADMINISTRATIVA', '_blank')">
+            📝 Inscribirme a esta carrera
+        </button>
+    </div>
+</body>
+</html>

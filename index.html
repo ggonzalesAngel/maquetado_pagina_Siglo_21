@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LICEO DE COMPUTACION SIGLO 21</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="hero">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="img/logo.png" alt="Logo Liceo de Computación Siglo 21" class="logo animate-float">
+        <h1 class="title-animated">LICEO DE COMPUTACIÓN SIGLO 21</h1>
+      </div>
+      <nav class="main-nav">
+        <a href="#ciclos">Ciclos</a>
+        <a href="#carreras">Carreras</a>
+        <a href="#basico">Básico</a>
+        <a href="#uniformes">Uniformes</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Bienvenida -->
+    <section class="welcome section fade-in">
+      <div class="intro">
+        <h2>Formando el futuro con valores, tecnología e inteligencia artificial 🤖✨</h2>
+        <p>En el <strong>Liceo de Computación Siglo 21</strong> ofrecemos educación integral desde Preprimaria hasta Diversificado, con enfoque moderno, humano y tecnológico. ¡Descubre todo lo que tenemos para ti!</p>
+      </div>
+    </section>
+
+    <!-- Ciclos -->
+    <section id="ciclos" class="section fade-in">
+      <h2>Ciclos que ofrecemos</h2>
+      <div class="grid">
+        <article class="card pastel-blue"><h3>Preprimaria</h3><p>Actividades lúdicas, estimulación temprana, natación y computación básica.</p></article>
+        <article class="card pastel-pink"><h3>Primaria</h3><p>Aprendizaje integral con talleres de natación y computación.</p></article>
+        <article class="card pastel-yellow"><h3>Básico</h3><p>Primero, Segundo y Tercero Básico. Enseñanza por proyectos con módulos de programación y natación.</p></article>
+        <article class="card pastel-green"><h3>Diversificado (Plan Diario)</h3><p>Seis carreras técnicas con enfoque práctico y laboral. Mensualidad: Q290.</p></article>
+        <article class="card pastel-lilac"><h3>Plan Fin de Semana</h3><p>Perito Contador, Bachiller en Computación por madurez y Básico por madurez.</p></article>
+      </div>
+    </section>
+
+    <!-- Carreras -->
+    <section id="carreras" class="section fade-in">
+      <h2>Carreras de Diversificado</h2>
+      <p style="text-align: center; margin-bottom: 30px; font-size: 1.1rem; color: #555;">
+        En el Plan Diario contamos con 6 carreras enfocadas en el desarrollo profesional y tecnológico del estudiante.
+      </p>
+      <div class="careers-section">
+        <div class="careers-grid">
+          <!-- Perito Contador -->
+          <article class="career-card career-contador" onclick="abrirCarrera('perito-contador')">
+            <div class="career-badge">3 Años</div>
+            <img src="imagen_carrera_basico/conta.jpeg" alt="Perito Contador" class="career-image">
+            <div class="career-content">
+              <h3>Perito Contador</h3>
+              <p>Contabilidad, impuestos y manejo de software contable</p>
+            </div>
+          </article>
+
+          <!-- Gerencia Administrativa -->
+          <article class="career-card career-gerencia" onclick="abrirCarrera('gerencia-administrativa')">
+            <div class="career-badge">3 Años</div>
+            <img src="imagen_carrera_basico/gerencia.jpeg" alt="Gerencia Administrativa" class="career-image">
+            <div class="career-content">
+              <h3>Gerencia Administrativa</h3>
+              <p>Gestión de recursos, logística y liderazgo organizacional</p>
+            </div>
+          </article>
+
+          <!-- Bachiller en Computación -->
+          <article class="career-card career-computacion" onclick="abrirCarrera('bachiller-computacion')">
+            <div class="career-badge">2 Años</div>
+            <img src="imagen_carrera_basico/compu.jpeg" alt="Bachiller en Computación" class="career-image">
+            <div class="career-content">
+              <h3>Bachiller en Computación</h3>
+              <p>Programación, redes, bases de datos y desarrollo web</p>
+            </div>
+          </article>
+
+          <!-- Bachiller Industrial -->
+          <article class="career-card career-industrial" onclick="abrirCarrera('bachiller-industrial')">
+            <div class="career-badge">3 Años</div>
+            <img src="imagen_carrera_basico/industrial.jpeg" alt="Bachiller Industrial" class="career-image">
+            <div class="career-content">
+              <h3>Bachiller Industrial</h3>
+              <p>Dibujo técnico, electrónica y automatización</p>
+            </div>
+          </article>
+
+          <!-- Electrónica y Dispositivos Digitales -->
+          <article class="career-card career-electronica" onclick="abrirCarrera('electronica-dispositivos-digitales')">
+            <div class="career-badge">3 Años</div>
+            <img src="imagen_carrera_basico/electronica.jpeg" alt="Electrónica y Dispositivos Digitales" class="career-image">
+            <div class="career-content">
+              <h3>Electrónica y Dispositivos Digitales</h3>
+              <p>Microcontroladores, prototipado y sistemas embebidos</p>
+            </div>
+          </article>
+
+          <!-- Magisterio Infantil Intercultural -->
+          <article class="career-card career-magisterio" onclick="abrirCarrera('magisterio-infantil-intercultural')">
+            <div class="career-badge">3 Años</div>
+            <img src="imagen_carrera_basico/magisterio.jpeg" alt="Magisterio Infantil Intercultural" class="career-image">
+            <div class="career-content">
+              <h3>Magisterio Infantil Intercultural</h3>
+              <p>Pedagogía, arte y desarrollo infantil</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Básico -->
+    <section id="basico" class="section fade-in">
+      <h2>Básico</h2>
+      <div class="basico-section">
+        <div class="basico-grid">
+          <div class="basico-card">
+            <h3>Primero Básico</h3>
+            <p>Computación y natación.</p>
+          </div>
+          <div class="basico-card">
+            <h3>Segundo Básico</h3>
+            <p>Programación inicial y proyectos prácticos.</p>
+          </div>
+          <div class="basico-card">
+            <h3>Tercero Básico</h3>
+            <p>Robótica y desarrollo preuniversitario.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería de actividades -->
+    <section id="galeria" class="section fade-in">
+      <h2>Galería de Actividades</h2>
+      <div class="gallery">
+        <img src="img/actividad1.jpg" alt="Actividad 1" class="gallery-img">
+        <img src="img/actividad2.jpg" alt="Actividad 2" class="gallery-img">
+        <img src="img/actividad3.jpg" alt="Actividad 3" class="gallery-img">
+        <img src="img/actividad4.jpg" alt="Actividad 4" class="gallery-img">
+        <img src="img/actividad5.jpg" alt="Actividad 5" class="gallery-img">
+        <img src="img/actividad6.jpg" alt="Actividad 6" class="gallery-img">
+        <img src="img/actividad7.jpg" alt="Actividad 7" class="gallery-img">
+        <img src="img/actividad8.jpg" alt="Actividad 8" class="gallery-img">
+        <img src="img/actividad9.jpg" alt="Actividad 9" class="gallery-img">
+        <img src="img/actividad10.jpg" alt="Actividad 10" class="gallery-img">
+        <img src="img/actividad11.jpg" alt="Actividad 11" class="gallery-img">
+        <img src="img/actividad12.jpg" alt="Actividad 12" class="gallery-img">
+      </div>
+    </section>
+
+    <!-- Uniformes -->
+    <section id="uniformes" class="section fade-in">
+      <h2>Uniformes y materiales</h2>
+      <div class="uniforms-container">
+        <div class="uniform-card">
+          <h3>Playera tipo polo</h3>
+          <div class="uniform-price">Q85</div>
+          <button class="consultar-stock" onclick="consultarStock('Playera tipo polo')">Consultar Stock</button>
+        </div>
+        <div class="uniform-card">
+          <h3>Playera de física</h3>
+          <div class="uniform-price">Q75</div>
+          <button class="consultar-stock" onclick="consultarStock('Playera de física')">Consultar Stock</button>
+        </div>
+        <div class="uniform-card">
+          <h3>Pantaloneta de física</h3>
+          <div class="uniform-price">Q95</div>
+          <button class="consultar-stock" onclick="consultarStock('Pantaloneta de física')">Consultar Stock</button>
+        </div>
+        <div class="uniform-card">
+          <h3>Pants de física</h3>
+          <div class="uniform-price">Q110</div>
+          <button class="consultar-stock" onclick="consultarStock('Pants de física')">Consultar Stock</button>
+        </div>
+        <div class="uniform-card">
+          <h3>Tela para pantalón</h3>
+          <div class="uniform-price">Q70</div>
+          <button class="consultar-stock" onclick="consultarStock('Tela para pantalón')">Consultar Stock</button>
+        </div>
+        <div class="uniform-card">
+          <h3>Tela para falda</h3>
+          <div class="uniform-price">Q65</div>
+          <button class="consultar-stock" onclick="consultarStock('Tela para falda')">Consultar Stock</button>
+        </div>
+        <div class="uniform-card">
+          <h3>Libro de inglés</h3>
+          <div class="uniform-price">Q120</div>
+          <button class="consultar-stock" onclick="consultarStock('Libro de inglés')">Consultar Stock</button>
+        </div>
+        <div class="uniform-card">
+          <h3>Libro de lectura</h3>
+          <div class="uniform-price">Q100</div>
+          <button class="consultar-stock" onclick="consultarStock('Libro de lectura')">Consultar Stock</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section fade-in">
+      <h2>Contacto</h2>
+      <div class="contact-container">
+        <div class="contact-method">
+          <a href="tel:+50278705377">
+            <img src="imagen_redes/telefono.png" alt="Teléfono" class="contact-icon">
+          </a>
+          <h3>Teléfono</h3>
+          <p><a href="tel:+50278705377">+502 7870-5377</a></p>
+        </div>
+        
+        <div class="contact-method">
+          <a href="mailto:info@liceo21.edu.gt">
+            <img src="imagen_redes/email.png" alt="Email" class="contact-icon">
+          </a>
+          <h3>Email</h3>
+          <p><a href="mailto:info@liceo21.edu.gt">info@liceo21.edu.gt</a></p>
+        </div>
+        
+        <div class="contact-method">
+          <h3>Redes Sociales</h3>
+          <div class="social-icons">
+            <a href="#"><img src="imagen_redes/facebook.png" alt="Facebook" class="social-icon"></a>
+            <a href="#"><img src="imagen_redes/insta.png" alt="Instagram" class="social-icon"></a>
+            <a href="#"><img src="imagen_redes/yutu.png" alt="YouTube" class="social-icon"></a>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrapper">
+        <iframe src="https://www.google.com/maps?q=1a.+Calle+0-04+zona+1+San+Antonio+Suchitepéquez&output=embed" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer fade-in">
+    <p>&copy; <span id="year"></span> Liceo de Computación Siglo 21 — Inspirando el conocimiento.</p>
+  </footer>
+
+  <!-- JavaScript externo -->
+  <script src="script.js"></script>
+  <script>
+    function abrirCarrera(carrera) {
+      window.open(`modulo_info_carreras/${carrera}.html`, '_blank');
+    }
+
+    function consultarStock(producto) {
+      const mensaje = `Hola, me gustaría consultar el stock de: ${producto}`;
+      const urlWhatsApp = `https://wa.me/+50200000000?text=${encodeURIComponent(mensaje)}`;
+      window.open(urlWhatsApp, '_blank');
+    }
+  </script>
+</body>
+</html>
